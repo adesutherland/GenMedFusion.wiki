@@ -9,6 +9,8 @@ In this digital age, the fusion of artificial intelligence (AI) and information 
 
 The project will focus on a realistic enterprise scenario: creating an end-to-end healthcare solution for healthcare providers. It will integrate various components, including electronic health records, a payment account system, and seamless integration with a partner insurance company. Additionally, the solution will empower insurance companies to define coverages and manage individual patient cases effectively.
 
+This project will also serve as a worked example to develop and verify the [ASAF](http://architectureportal.org/asaf) (A Simple Architectural Framework).
+
 # The Role of AI
 
 While AI alone cannot develop the entire solution, the goal is to explore how an architect, in this case myself, can collaborate with AI to accelerate the development process. By leveraging AI's capabilities, we aim to enhance productivity and assess the achievable levels of efficiency.
